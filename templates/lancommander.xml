@@ -14,7 +14,7 @@ https://lancommander.app/Server/Installation/Docker</Overview>
   <Category>GameServers: Tools: MediaApp:Other MediaServer:Other</Category>
   <WebUI>http://[IP]:[PORT:1337]</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/PhuriousGeorge/unraid-templates/master/templates/lancommander.xml</TemplateURL>
-  <Icon>https://github.com/LANCommander/LANCommander/blob/main/LANCommander/favicon.png?raw=true</Icon>
+  <Icon>https://raw.githubusercontent.com/LANCommander/LANCommander/refs/heads/main/LANCommander.Server/wwwroot/favicon.png</Icon>
   <ExtraParams>--restart unless-stopped</ExtraParams>
   <PostArgs/>
   <Requires/>
