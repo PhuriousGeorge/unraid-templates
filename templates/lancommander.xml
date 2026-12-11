@@ -1,1 +1,32 @@
-init
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>lancommander</Name>
+  <Repository>lancommander/lancommander:latest</Repository>
+  <Registry>https://hub.docker.com/r/lancommander/lancommander/</Registry>
+  <Network>bridge</Network>
+  <Shell>bash</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/LANCommander/LANCommander</Support>
+  <Project>https://lancommander.app/</Project>
+  <ReadMe/>
+  <Overview>An open-source digital video game distribution system. &#xD;
+https://lancommander.app/Server/Installation/Docker</Overview>
+  <Category>GameServers: Tools: MediaApp:Other MediaServer:Other</Category>
+  <WebUI>http://[IP]:[PORT:1337]</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/PhuriousGeorge/unraid-templates/master/templates/lancommander.xml</TemplateURL>
+  <Icon>https://github.com/LANCommander/LANCommander/blob/main/LANCommander/favicon.png?raw=true</Icon>
+  <ExtraParams>--restart unless-stopped</ExtraParams>
+  <PostArgs/>
+  <Requires/>
+  <Config Name="Appdata &amp;amp; Media" Target="/app/Data" Default="/mnt/user/appdata/lancommander" Mode="rw" Description="Config &amp;amp; Media storage location" Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/lancommander</Config>
+  <Config Name="Web Interface Port" Target="1337" Default="1337" Mode="tcp" Description="" Type="Port" Display="always" Required="true" Mask="false">1337</Config>
+  <Config Name="Beacon Broadcast Port" Target="35891" Default="35891" Mode="udp" Description="" Type="Port" Display="always" Required="false" Mask="false">35891</Config>
+  <Config Name="Timezone" Target="TZ" Default="America/Chicago" Mode="" Description="" Type="Variable" Display="always" Required="true" Mask="false">America/Chicago</Config>
+  <Config Name="PUID" Target="PUID" Default="99" Mode="" Description="" Type="Variable" Display="always" Required="true" Mask="false">99</Config>
+  <Config Name="PGID" Target="PGID" Default="100" Mode="" Description="" Type="Variable" Display="always" Required="true" Mask="false">100</Config>
+  <Config Name="Uploads Location" Target="/app/Data/Uploads" Default="" Mode="rw,shared" Description="Optional alternate location for game archive storage" Type="Path" Display="always" Required="false" Mask="false"></Config>
+  <Config Name="Saves Location" Target="/app/Data/Saves" Default="" Mode="rw,shared" Description="Optional alternate location for save storage" Type="Path" Display="always" Required="false" Mask="false"></Config>
+  <Config Name="STEAMCMD" Target="STEAMCMD" Default="0|1" Mode="" Description="Install SteamCMD" Type="Variable" Display="always" Required="false" Mask="false">0</Config>
+  <Config Name="WINE" Target="WINE" Default="0|1" Mode="" Description="Install WINE" Type="Variable" Display="always" Required="false" Mask="false">0</Config>
+  <Config Name="IPX Relay" Target="213" Default="213" Mode="udp" Description="IPX Relay" Type="Port" Display="always" Required="false" Mask="false">213</Config>
+</Container>
